@@ -10,7 +10,7 @@
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    background-color: rgb(240, 229, 215);
+    background-color: rgb(230, 226, 222);
     width: 33vh;
 }
 
@@ -65,12 +65,12 @@ button{
     color: white;
     padding: 12px;
     justify-content: left;
-    width: 93%;
+    width: 100%;
     padding: 10px;
-    border-radius: 10px;
 }
 
 p{
+    padding-top: 100px;
     width: 260px;
     padding: 10px;
     background-color: white;
@@ -87,4 +87,14 @@ p{
     justify-content: center;
     flex-direction: column;
     padding: 200px;
+
+}
+
+
+footer{
+    font-size: 12px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    color: rgb(168, 163, 163);
 }
